@@ -25,7 +25,7 @@ After you have an Azure account w/ Subscription and create an administrative IAM
 - In "Certificates & secrets", click "New client secret", name your secrets, save the Client Secret value locally
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-Checkpoint: at this stage, you should have the following keys, which are required for ```numerai setup -p azure```
+**Checkpoint**: at this stage, you should have the following keys, which are required for ```numerai setup -p azure```
 - Subscription ID
 - Client ID
 - Tenant ID
