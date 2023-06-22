@@ -24,11 +24,14 @@ After you have an Azure account w/ Subscription and create an administrative IAM
 - In "Certificates & secrets", click "New client secret", name your secrets, save the client secret value locally, **you will not see the value again**
 - Save the "Application (client) ID", "Directory (tenant) ID" locally
 
+---------------------------------------------------------------------------------------------------------------------------------------------------
 Checkpoint: at this stage, you should have the following keys, these are required to "numerai setup -p azure"
 - Subscription ID
 - Client ID
 - Tenant ID
 - Client Secret
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 4. Create a new IAM role
 - Go to Access Control(IAM) in your [Subscriptions](https://portal.azure.com/#view/Microsoft_Azure_Billing/SubscriptionsBlade)
