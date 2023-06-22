@@ -25,7 +25,7 @@ After you have an Azure account w/ Subscription and create an administrative IAM
 - Save the "Application (client) ID", "Directory (tenant) ID" locally
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
-Checkpoint: at this stage, you should have the following keys, these are required to "numerai setup -p azure"
+Checkpoint: at this stage, you should have the following keys, which are required to ```numerai setup -p azure```
 - Subscription ID
 - Client ID
 - Tenant ID
