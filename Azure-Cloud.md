@@ -82,6 +82,7 @@ NOTES:
 
 
 # Architecture
+[Pending updated architecture graph]
 We use 4 primary resources in Azure to run your compute Node. The links will take you to the Azure Portal where you can monitor any of these resources for a given node, just visit the link and select the resource with the same name as the node you want to monitor (further directions are given for each resource below).
 
 [Resource Groups](https://portal.azure.com/#view/HubsExtension/BrowseResourceGroups): Each compute node will be stored in a separate resource group, you may check all of the following components by each node
