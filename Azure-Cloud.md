@@ -1,6 +1,6 @@
 Azure Cloud is the cloud service provided by Microsoft. In this section, we've documented how to sign up for Azure and create a valid Azure Identity for the numerai-cli.
 
-**Important Reminder**: Azure Container Registry fee is starting at $3 USD/month, will add other private docker image registries (Docker Hub/Canister support in future versions.
+**Important Reminder**: Azure Container Registry fee is starting at $3 USD/month, will add other private docker image registries (Docker Hub/Canister/others) support in future versions.
 
 # Azure Sign Up
 You need to sign up for an Azure account and create your Azure Subscription for billing purposes.
