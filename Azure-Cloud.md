@@ -20,9 +20,8 @@ After you have an Azure account w/ Subscription and create an administrative IAM
 - Add new "App Registration", name your app "numerai-cli", **remember this app name**
 - Select "Accounts in this organizational directory only (Default Directory only - Single tenant)" for "Account type"
 - Click "Create" to register the app
-- Select the App Registration that you just created
+- Select the App Registration that you just created, save the "Application (client) ID", "Directory (tenant) ID" locally
 - In "Certificates & secrets", click "New client secret", name your secrets, save the client secret value locally, **you will not see the value again**
-- Save the "Application (client) ID", "Directory (tenant) ID" locally
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------
 Checkpoint: at this stage, you should have the following keys, which are required to ```numerai setup -p azure```
